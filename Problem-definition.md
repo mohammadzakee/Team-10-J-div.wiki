@@ -30,4 +30,51 @@ THE FOLLOWING ARE THE INFORMATION OBTAINED FROM THE WEBSITE SEARCH , LITERACY SO
 |-|-|
 | Based on the handling of the machine | The machine must be optimally arranged initially then shifted |
 | The rope slag  on increased temperature | The ropes must be temperature resistant |
-| 
+
+## A list of design objectives 
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+## Prioritize the identified design objectives
+
+Priority among various objectives is set though
+
+a technique called pair wise comparison chart(PCC)
+
+| Goals |  |    | | | | |
+|-|-|-|-|-|-|-|
+| | | | | | | |
+| | | | | | | |
+| | | | | | | |
+| | | | | | | | 
+| | | | | | | |
+| | | | | | | | 
+
+Ranking the objectives in the order of decreasing 
+
+value of importance and the list is
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+## Version 1.1
+
+
+
+
+
