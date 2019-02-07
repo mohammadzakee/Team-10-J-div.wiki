@@ -22,5 +22,9 @@ The ROBO-Sloth is comparatively simpler as far as its behavior is concerned. It 
 move along a pre-defined path. An improvement in design would be to enable the robot to
 shift between ropes, whereby the problem would become that of motion in space rather than
 along predefined path (rope).
+
+
 ## DIY PROJECTS
+
+
 
