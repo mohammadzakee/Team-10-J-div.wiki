@@ -24,11 +24,11 @@ shift between ropes, whereby the problem would become that of motion in space ra
 along predefined path (rope).
 
 
-## DIY PROJECTS
+# DIY PROJECTS
 
-# Rope walking robot using Yellow DC motor(1)
+## Rope walking robot using Yellow DC motor(1)
 
-WORKING PRINCIPLE
+### WORKING PRINCIPLE
 
 
 Using yellow dc motor , ice cream sticks , iron wires and a battery we can make this
@@ -40,11 +40,13 @@ alternative movement of legs so that the machine can move.
 
  
 
-Rope climbing robot (2)
+## Rope climbing robot (2)
+
+### WORKING PRINCIPLE
 
 
-CONSTRUCTION - To make it , we need a geared motor or a servo motor . Now comes the 
-modification part , we need to open it and take the circuit out . Cut the three wires 
+To make it , we need a geared motor or a servo motor . Now comes the 
+modification par , we need to open it and take the circuit out . Cut the three wires 
 from the circuit and take the middle wire which is connected to the body out . On the 
 top side of the gear there , there is a knot . Cut it out .Then connect back all long 
 wire from the motor . Check if the motor is continuously rotating . Exactly opposite 
@@ -62,7 +64,9 @@ switch in series with the motor and stick it with a double gear set . Apply some
 the friction with the rope . Now the rope climbing robot is complete!
 
 
-Rope walking robot (3)
+## Rope walking robot (3)
+
+### WORKING PRINCIPLE
 
 
    
