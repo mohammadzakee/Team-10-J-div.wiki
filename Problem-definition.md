@@ -21,6 +21,7 @@ Clients : Mr.Raghuraj
 | How much weight can it lift? | Constraints |
 | What should be type of the machine (humanoid or machine)? | Constraints |
 | How the machine should be controlled? | Functions |
+| The machine should be user friendly | Functions | 
 | How should the machine notify when it reaches destination? | Functions |
 | Should the machine notify when there is an intrusion? | Functions |
 
@@ -73,6 +74,50 @@ value of importance and the list is
 5.
 
 ## Version 1.1
+
+
+
+
+
+
+
+## Identify constraints
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+## Version 1.2
+
+
+
+
+
+
+## Identify Functions 
+
+1.
+
+2.
+
+3.
+
+4.
+
+## Problem definition 1.3
+
+
+
+
+
+
+
 
 
 
